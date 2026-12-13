@@ -240,9 +240,29 @@ html{scrollbar-color:var(--color-neutral-400) var(--color-bg)}
     </div>
   </div>
 
+  <section id="experience" data-sec="experience" class="sec" style="padding:72px 0 80px">
+    <div class="sweep" style="transform:{{ bars.experience }}"></div>
+    <div class="gut"><span class="n">01</span><span class="p">~/work</span><span class="c">$ last -w khizar</span></div>
+    <div style="min-width:0">
+    <h2 class="h-lg" style="margin-bottom:8px" aria-label="{{ title.experience }}"><span aria-hidden="true">{{ head.experience }}<span class="cur"></span></span></h2>
+    <sc-for list="{{ exp }}" as="v" hint-placeholder-count="1">
+      <div class="row" style="opacity:{{ v.o }};transform:{{ v.t }};transition:opacity .5s ease {{ v.d }},transform .6s cubic-bezier(.2,.7,.2,1) {{ v.d }}">
+        <div>
+          <div style="font-family:'JetBrains Mono',ui-monospace,monospace;font-size:12px;color:var(--color-accent-700);margin-bottom:4px">{{ v.when }}</div>
+          <h3 style="font-size:24px;line-height:1.05;text-transform:uppercase;margin:0">{{ v.role }}</h3>
+          <div style="font-size:15px;color:var(--color-neutral-800);margin-top:4px">{{ v.org }}</div>
+        </div>
+        <div>
+          <sc-for list="{{ v.bullets }}" as="x"><p class="bul">{{ x }}</p></sc-for>
+        </div>
+      </div>
+    </sc-for>
+    </div>
+  </section>
+
   <section id="lab" data-sec="lab" class="sec" style="padding:72px 0 104px">
     <div class="sweep" style="transform:{{ bars.lab }}"></div>
-    <div class="gut" style="position:static"><span class="n">01</span><span class="p">~/homelab</span><span>2022 – Present</span><span class="c">$ ssh root@lapprox.home.lab</span></div>
+    <div class="gut" style="position:static"><span class="n">02</span><span class="p">~/homelab</span><span>2022 – Present</span><span class="c">$ ssh root@lapprox.home.lab</span></div>
     <div style="min-width:0">
     <h2 class="h-lg" style="margin-bottom:40px" aria-label="{{ title.lab }}"><span aria-hidden="true">{{ head.lab }}<span class="cur"></span></span></h2>
     </div>
@@ -332,7 +352,7 @@ html{scrollbar-color:var(--color-neutral-400) var(--color-bg)}
   <section id="certs" data-sec="certs" class="band">
     <div class="sec" style="padding:56px 0 72px;border-top:0">
     <div class="sweep" style="transform:{{ bars.certs }}"></div>
-    <div class="gut"><span class="n">02</span><span class="p">~/certs</span><span>11 issued · 2026 – 2023</span><span class="c">tty1 · /var/log/certs.log</span></div>
+    <div class="gut"><span class="n">03</span><span class="p">~/certs</span><span>11 issued · 2026 – 2023</span><span class="c">tty1 · /var/log/certs.log</span></div>
     <div style="min-width:0">
     <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px 24px;margin-bottom:24px">
       <h2 class="h-md" aria-label="{{ title.certs }}"><span aria-hidden="true">{{ head.certs }}<span class="cur"></span></span></h2>
@@ -361,7 +381,7 @@ html{scrollbar-color:var(--color-neutral-400) var(--color-bg)}
 
   <section id="projects" data-sec="projects" class="sec" style="padding:72px 0 112px">
     <div class="sweep" style="transform:{{ bars.projects }}"></div>
-    <div class="gut"><span class="n">03</span><span class="p">~/src</span><span class="c">$ git log --author=khizar</span></div>
+    <div class="gut"><span class="n">04</span><span class="p">~/src</span><span class="c">$ git log --author=khizar</span></div>
     <div style="min-width:0;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:12px 24px;margin-bottom:36px">
       <h2 class="h-lg" aria-label="{{ title.projects }}"><span aria-hidden="true">{{ head.projects }}<span class="cur"></span></span></h2>
       <span class="deskhint">drag a title bar to move a window · double-click to reset</span>
@@ -437,7 +457,7 @@ html{scrollbar-color:var(--color-neutral-400) var(--color-bg)}
 
   <section id="skills" data-sec="skills" class="sec" style="padding:56px 0 88px">
     <div class="sweep" style="transform:{{ bars.skills }}"></div>
-    <div class="gut"><span class="n">04</span><span class="p">~/skills</span><span class="c">$ lsmod · click a module to grep it</span></div>
+    <div class="gut"><span class="n">05</span><span class="p">~/skills</span><span class="c">$ lsmod · click a module to grep it</span></div>
     <div style="min-width:0">
     <h2 class="h-md" style="margin-bottom:20px" aria-label="{{ title.skills }}"><span aria-hidden="true">{{ head.skills }}<span class="cur"></span></span></h2>
     <div style="border-top:1px solid var(--color-divider)">
@@ -460,7 +480,7 @@ html{scrollbar-color:var(--color-neutral-400) var(--color-bg)}
 
   <section id="activity" data-sec="activity" class="sec" style="padding:56px 0 96px">
     <div class="sweep" style="transform:{{ bars.activity }}"></div>
-    <div class="gut"><span class="n">05</span><span class="p">~/activity</span><span class="c">$ cat *.log</span></div>
+    <div class="gut"><span class="n">06</span><span class="p">~/activity</span><span class="c">$ cat *.log</span></div>
     <div style="min-width:0">
     <h2 class="h-md" style="margin-bottom:20px" aria-label="{{ title.activity }}"><span aria-hidden="true">{{ head.activity }}<span class="cur"></span></span></h2>
     <sc-for list="{{ nclSeasons }}" as="n" hint-placeholder-count="2">
@@ -496,7 +516,7 @@ html{scrollbar-color:var(--color-neutral-400) var(--color-bg)}
   <section id="hackhcc" data-sec="hackhcc" style="position:relative;padding:20px 0 120px;border-top:1px solid var(--color-divider);scroll-margin-top:64px">
     <div class="sweep" style="position:absolute;left:0;top:-1px;height:1px;width:100%;background:var(--color-accent);transform-origin:0 50%;transition:transform 1.3s cubic-bezier(.7,0,.2,1);transform:{{ bars.hackhcc }}"></div>
     <div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font-family:'JetBrains Mono',ui-monospace,monospace;font-size:12px">
-      <span style="color:var(--color-accent-700)"><b style="font-family:var(--font-heading);font-weight:600;font-size:40px;line-height:.9;color:var(--color-accent);vertical-align:-6px;margin-right:12px">06</b>~/hackhcc · organizer</span>
+      <span style="color:var(--color-accent-700)"><b style="font-family:var(--font-heading);font-weight:600;font-size:40px;line-height:.9;color:var(--color-accent);vertical-align:-6px;margin-right:12px">07</b>~/hackhcc · organizer</span>
       <span style="display:flex;align-items:center;gap:8px;color:var(--color-neutral-700)"><span style="flex:none;width:8px;height:8px;background:var(--color-accent);animation:pulse 1.4s ease-in-out infinite"></span>Chief Technology Officer · Computer Science Association · 2025 – Present</span>
     </div>
     <div data-par="-0.12" data-par-max="24" style="position:relative;margin:40px 0 40px;font-family:var(--font-heading);font-weight:600;font-size:clamp(60px,19vw,300px);line-height:.82;letter-spacing:-.02em;text-transform:uppercase;color:var(--color-accent);text-shadow:0 0 40px color-mix(in srgb,var(--color-accent) 40%,transparent)">
@@ -529,7 +549,7 @@ html{scrollbar-color:var(--color-neutral-400) var(--color-bg)}
 
   <section id="volunteer" data-sec="volunteer" class="sec" style="padding:56px 0 80px">
     <div class="sweep" style="transform:{{ bars.volunteer }}"></div>
-    <div class="gut"><span class="n">07</span><span class="p">~/volunteer</span><span class="c">$ history | grep -i role</span></div>
+    <div class="gut"><span class="n">08</span><span class="p">~/volunteer</span><span class="c">$ history | grep -i role</span></div>
     <div style="min-width:0">
     <h2 class="h-md" style="margin-bottom:8px" aria-label="{{ title.volunteer }}"><span aria-hidden="true">{{ head.volunteer }}<span class="cur"></span></span></h2>
     <sc-for list="{{ vol }}" as="v" hint-placeholder-count="2">
@@ -549,7 +569,7 @@ html{scrollbar-color:var(--color-neutral-400) var(--color-bg)}
 
   <section id="edu" data-sec="edu" class="sec" style="padding:56px 0 72px">
     <div class="sweep" style="transform:{{ bars.edu }}"></div>
-    <div class="gut"><span class="n">08</span><span class="p">~/edu</span><span class="c">$ git log --oneline</span></div>
+    <div class="gut"><span class="n">09</span><span class="p">~/edu</span><span class="c">$ git log --oneline</span></div>
     <div style="min-width:0">
     <h2 class="h-md" style="margin-bottom:8px" aria-label="{{ title.edu }}"><span aria-hidden="true">{{ head.edu }}<span class="cur"></span></span></h2>
     <sc-for list="{{ edu }}" as="e" hint-placeholder-count="2">
@@ -564,7 +584,7 @@ html{scrollbar-color:var(--color-neutral-400) var(--color-bg)}
 
   <section id="contact" data-sec="contact" class="sec" style="padding:56px 0 64px">
     <div class="sweep" style="transform:{{ bars.contact }}"></div>
-    <div class="gut"><span class="n">09</span><span class="p">~/contact</span></div>
+    <div class="gut"><span class="n">10</span><span class="p">~/contact</span></div>
     <div style="min-width:0">
     <h2 class="h-md" style="margin-bottom:28px" aria-label="{{ title.contact }}"><span aria-hidden="true">{{ head.contact }}<span class="cur"></span></span></h2>
     <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:40px;align-items:start;perspective:1400px">
@@ -613,8 +633,8 @@ const NAME = 'KHIZAR AHMED';
 const BIO = 'A curious learner driven to understand how systems work down to the lowest level. 18-year-old Information Systems student with eleven certifications including CCNA, CompTIA CySA+, Security+, Network+ and A+, plus four years running a self-hosted Proxmox and pfSense lab.';
 const HERO_CMD = 'cat about.txt';
 const GLYPHS = '#%&*+=<>/\\|01$@';
-const TITLES = { certs: 'Certifications', skills: 'Technical Skills', lab: 'Home Lab', projects: 'Projects', activity: 'Activities', volunteer: 'Volunteering', edu: 'Education', contact: 'Contact' };
-const SEC_IDS = { lab: 'lab', certs: 'certs', projects: 'projects', skills: 'skills', activity: 'activity', hackhcc: 'hackhcc', volunteer: 'volunteer', edu: 'edu', contact: 'contact' };
+const TITLES = { experience: 'Experience', certs: 'Certifications', skills: 'Technical Skills', lab: 'Home Lab', projects: 'Projects', activity: 'Activities', volunteer: 'Volunteering', edu: 'Education', contact: 'Contact' };
+const SEC_IDS = { experience: 'experience', lab: 'lab', certs: 'certs', projects: 'projects', skills: 'skills', activity: 'activity', hackhcc: 'hackhcc', volunteer: 'volunteer', edu: 'edu', contact: 'contact' };
 const CERTS = [
   { n: 'Microsoft Endpoint Administrator (MD-102)', f: 'md-102', v: 'Microsoft', g: 'other', d: 202609, ds: 'Sep 2026', note: 'Microsoft Learn — Intune device management.' },
   { n: 'Cisco CCNA', f: 'ccna', v: 'Cisco', g: 'other', d: 202608, ds: 'Aug 2026', note: 'Credly — network access, IP connectivity and services, security fundamentals.' },
@@ -651,6 +671,9 @@ const PROJECTS = [
   { file: 'tryhackme.md', when: '2022 – Present', title: 'TryHackMe — Hands-On Labs', bullets: ['Completed 300+ practical labs spanning Linux/Windows administration, Active Directory, and system security.', 'Practiced system hardening, troubleshooting, and incident response across simulated enterprise environments.'] },
   { file: 'ctf.md', when: '2022 – Present', title: 'Capture the Flag (CTF) Competitor', bullets: ['CTFtime, HackTheBox.', 'Solve networking, web, and system security challenges in team competitions, applying hands-on analysis.'] },
   { file: 'roadmap.md', when: '2024', title: 'Roadmap.sh — Technical Writer', bullets: ['Wrote technical guides covering setup steps, tooling, and best practices for developer and IT audiences.'] },
+];
+const EXP = [
+  { when: 'December 2026 – Present', role: 'Systems Administrator (Contract)', org: 'AK Bookkeeping — IT for Molecular and Genetic Testing Labs', bullets: ['Manage UniFi firewalls, switches and Wi-Fi across 5+ labs, plus 50+ devices enrolled in Microsoft Intune (MDM).', 'Administer multiple Google Workspace tenants, running staff onboarding/offboarding and managing user access (IAM).', 'Write custom PowerShell scripts to audit Intune device compliance and report on device and account usage.', 'Provide end-user IT support, troubleshooting printers, hardware and software, and handle website development.'] },
 ];
 const VOL = [
   { when: '2025 – Present', role: 'Chief Technology Officer', org: 'Computer Science Association, Houston City College', bullets: ['Part of organizing HackHCC (website development, sign up portal, emails), the first ever hackathon for Houston City College.', "Build and maintain the association's website, managing hosting, content updates, and routine upkeep.", 'Plan, organize, coordinate with speakers for workshops.'] },
@@ -723,7 +746,7 @@ const TR_UP = { br0: 'wan', pf: 'br0', br1: 'pf', nix: 'br0', vpn: 'br0', siem: 
 const TR_ALIAS = { router: 'wan', vmbr0: 'br0', pfsense: 'pf', vmbr1: 'br1', nixos: 'nix', wireguard: 'vpn', openvpn: 'vpn', wazuh: 'siem', kali: 'nat', native: 'nat', vlan80: 'v80', ad: 'v80', vlan666: 'v666', vlan999: 'v999' };
 const TR_HOPS = k => { const p = []; for (let n = k; n; n = TR_UP[n]) p.unshift(n); return k === 'v999' ? p.slice(0, 3) : p; }; // vlan999: pfSense drops it, only Kali may reach it
 const TR_SEG = (a, b) => [TR_XY[a], ...(b === 'vpn' ? [[200, 92], [200, 156]] : TR_UP[b] === 'br1' ? [[320, 258], [TR_XY[b][0], 258]] : []), TR_XY[b]]; // follow the drawn wires
-const HELP = 'cmds: whoami · certs · skills · lab · projects · activity · hackhcc · volunteer · edu · contact · resume · linkedin · github · grep <term> · traceroute <node> · flag · boot · theme [green|amber|white] · clear · keys 0–9 jump';
+const HELP = 'cmds: whoami · experience · certs · skills · lab · projects · activity · hackhcc · volunteer · edu · contact · resume · linkedin · github · grep <term> · traceroute <node> · flag · boot · theme [green|amber|white] · clear · keys 0–9 jump';
 
 class Component extends DCLogic {
   state = { bootN: 0, phase: 'run', nameP: 0, heroN: 0, bioN: 0, seen: {}, typed: {}, filter: 'all', cmd: '', out: [{ t: 'portfolio shell ready — ' + HELP, c: 'var(--color-accent-300)' }], now: new Date(), t0: Date.now(), scroll: 0, moonT: 0, focused: false, labSel: 'pf', active: 'top', xl: false, navScr: null, wide: typeof innerWidth === 'undefined' ? true : innerWidth >= 760, nclP: 0, hackP: 0, hackN: 0 };
@@ -746,7 +769,7 @@ class Component extends DCLogic {
   grep(term) {
     const q = term.toLowerCase(), hits = [];
     const corpus = [
-      ['about', BIO], ['certs', CERTS.map(c => c.n + ' ' + c.note).join(' ')], ['skills', SKILLS.map(s => s[1] + ' ' + s[2].join(' ')).join(' ')],
+      ['about', BIO], ['experience', EXP.map(v => v.role + ' ' + v.org + ' ' + v.bullets.join(' ')).join(' ')], ['certs', CERTS.map(c => c.n + ' ' + c.note).join(' ')], ['skills', SKILLS.map(s => s[1] + ' ' + s[2].join(' ')).join(' ')],
       ['lab', LAB.join(' ')], ['projects', 'HackRice 2026 hackathon weekend. NASA pre-apprenticeship Houston City College moon base lunar network team lead hardware temperature cybersecurity Wi-Fi locate instruments. Wayne Finance Actual Budget fork which adds AI and auto receipt ingestion and a PWA mobile app and simplifies usage'],
       ['activity', 'National Cyber League ' + PROJECTS.map(p => p.title + ' ' + p.bullets.join(' ')).join(' ')], ['hackhcc', HACKLOG.map(l => l[1]).join(' ')],
       ['volunteer', VOL.map(v => v.role + ' ' + v.org + ' ' + v.bullets.join(' ')).join(' ')], ['edu', EDU.map(e => e.school + ' ' + e.what).join(' ')],
@@ -1096,6 +1119,7 @@ class Component extends DCLogic {
       hackLog: HACKLOG.slice(0, s.hackN).map(([tag, text]) => ({ tag, text })),
       hackMods: HACKMODS.map(([id, name], i) => ({ id, name, status: seen.hackhcc ? 'DEPLOYED' : 'PENDING', w: seen.hackhcc ? '100%' : '0%', d2: (400 + i * 300) + 'ms', ...rvi('hackhcc', i + 1, 140) })),
       projects: PROJECTS.map((p, i) => ({ ...p, ...rvi('activity', i + 2, 110) })),
+      exp: EXP.map((v, i) => ({ ...v, ...rvi('experience', i, 140) })),
       vol: VOL.map((v, i) => ({ ...v, ...rvi('volunteer', i, 140) })),
       edu: EDU.map((e, i) => ({ ...e, ...rvi('edu', i, 140) })),
       contacts: CONTACTS.map((c, i) => ({ ...c, plain: !c.href, ...rvi('contact', i + 1, 110) })),
