@@ -5,6 +5,15 @@ const SYSINFO = [
   ['role', 'Information Systems student · HCC'], ['certs', '11 · CCNA, CySA+, Sec+, Net+, A+'],
   ['lab', 'Proxmox + pfSense · 4 yrs'], ['thm', '300+ labs'], ['ncl', 'Fall 2026: 136th of 6,366 overall · 2nd of 72 at HCC'], ['seeking', 'IT support · sysadmin · SecOps'],
 ];
+const EXP = {
+  when: 'December 2026 – Present', role: 'Systems Administrator (Contract)', org: 'AK Bookkeeping — IT for Molecular and Genetic Testing Labs',
+  bullets: [
+    'Manage UniFi firewalls, switches and Wi-Fi across 5+ labs, plus 50+ devices enrolled in Microsoft Intune (MDM).',
+    'Administer multiple Google Workspace tenants, running staff onboarding/offboarding and managing user access (IAM).',
+    'Write custom PowerShell scripts to audit Intune device compliance and report on device and account usage.',
+    'Provide end-user IT support, troubleshooting printers, hardware and software, and handle website development.',
+  ],
+};
 const CERTS = [
   ['Sep 2026', 'Microsoft Endpoint Administrator (MD-102)'], ['Aug 2026', 'Cisco CCNA'],
   ['Jun 2026', 'AWS Certified Cloud Practitioner (CLF-C02)'], ['Jun 2026', 'CompTIA Network+'],
@@ -37,6 +46,8 @@ function render(color) {
   return [
     '', g('  KHIZAR AHMED'), d('  $ cat about.txt'), wrap(BIO, '  '), '',
     kv(SYSINFO), '',
+    h('Experience'), '  ' + d(EXP.when), '  ' + EXP.role, wrap(EXP.org, '  '),
+    EXP.bullets.map(s => wrap(s, '  ').replace('  ', '- ')).join('\n'), '',
     h('Certifications'), CERTS.map(([when, n]) => '  ' + d(when) + '  ' + n).join('\n'), '',
     h('Home Lab'), LAB.map(s => wrap(s, '  ').replace('  ', '- ')).join('\n'), '',
     h('Contact'), kv(CONTACTS), '',
